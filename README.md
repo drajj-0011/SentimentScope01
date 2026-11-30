@@ -212,3 +212,7 @@ This project uses GitHub Actions to automatically:
 - Perform API smoke tests.
 
 The workflow runs on pushes, pull requests and manual triggers.
+
+## Model Evaluation
+
+SentimentScope evaluates text sentiment using a machine learning pipeline based on TF-IDF feature extraction and Logistic Regression. The model classifies text into negative, neutral, and positive sentiment categories.
